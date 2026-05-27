@@ -1,0 +1,35 @@
+{
+  "name": "@simetry/widgets",
+  "version": "0.1.0",
+  "description": "Embeddable Web Components for the Simetry eSIM protocol — drop-in price ticker, plan browser, and tier badge",
+  "main":   "./dist/simetry-widgets.umd.js",
+  "module": "./dist/simetry-widgets.es.js",
+  "types":  "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import":  "./dist/simetry-widgets.es.js",
+      "require": "./dist/simetry-widgets.umd.js",
+      "types":   "./dist/index.d.ts"
+    },
+    "./cdn": "./dist/simetry-widgets.iife.js"
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "dev":           "vite",
+    "build":         "tsc --noEmit && vite build",
+    "build:types":   "tsc --declaration --emitDeclarationOnly --outDir dist",
+    "preview":       "vite preview",
+    "serve:demo":    "vite --open demo/index.html",
+    "lint":          "tsc --noEmit"
+  },
+  "keywords": [
+    "simetry", "esim", "web3", "base", "widget",
+    "web-components", "embeddable", "smt-token"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vite":       "^5.3.0",
+    "vite-plugin-dts": "^3.9.0"
+  }
+}
